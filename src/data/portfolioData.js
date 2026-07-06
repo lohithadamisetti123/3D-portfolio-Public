@@ -9,7 +9,7 @@ export const personalInfo = {
   brandName: "Lohitha",
   title: "Full Stack Developer",
   location: "India",
-  phone: "+91 9640225564",
+  phone: "+91 99999999",
   emails: {
     primary: "damisettilohitha@gmail.com",
     secondary: "damisettilohitha@gmail.com",
